@@ -1,0 +1,23 @@
+# Fill in the LW Tools WS endpoint under 插件 → 平台驱动.
+[host]
+endpoint_file = 'D:\path\to\lw-tools\config\plugin-endpoint.json'
+
+# For a remote host, replace endpoint_file with these fields:
+# url = 'wss://lw-tools.example.net/'
+# token_env = 'LW_WS_TOKEN'
+
+[[bots]]
+app_id = 'cli_replace_me'
+# Set this to the environment variable name.
+app_secret_env = 'FEISHU_APP_SECRET'
+# Use app_secret alone to keep a literal secret in the local config:
+# app_secret = 'replace_me'
+display_name = '飞书机器人'
+
+# For international Lark:
+# domain = 'https://open.larksuite.com'
+
+# Optional. Normalizes mentions of this robot to its LW Tools account ID.
+# bot_open_id = 'ou_replace_me'
+
+# Add more [[bots]] blocks with a different app_id and app_secret_env.
