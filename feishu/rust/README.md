@@ -57,4 +57,4 @@ cargo run --release --locked -- .\feishu.toml
 
 `cargo test --locked` 用本地模拟服务验证驱动程序握手、账号同步、飞书事件回执、消息转换、插件下发、飞书引用回复、Token 失效后刷新、附件下载与私聊图片上传。验证真实租户时，发布飞书应用后同时核对 LW Tools 的消息记录和客户端回复。
 
-协议与接入参考见 [LW Tools 外部平台驱动](https://github.com/AnxiangLemon/lw-sdk/blob/main/docs/external-channel-protocol.md)、[飞书 Echo Bot](https://github.com/larksuite/lark-samples/tree/main/echo_bot)、[飞书长连接 SDK](https://github.com/larksuite/oapi-sdk-python/blob/v2_main/lark_oapi/ws/client.py) 和 [AstrBot Lark 适配器](https://github.com/AstrBotDevs/AstrBot/blob/master/astrbot/core/platform/sources/lark/lark_adapter.py)。
+协议与接入参考见 [外部平台驱动开发指南](../../docs/driver-development.md)、[飞书 Echo Bot](https://github.com/larksuite/lark-samples/tree/main/echo_bot)、[飞书长连接 SDK](https://github.com/larksuite/oapi-sdk-python/blob/v2_main/lark_oapi/ws/client.py) 和 [AstrBot Lark 适配器](https://github.com/AstrBotDevs/AstrBot/blob/master/astrbot/core/platform/sources/lark/lark_adapter.py)。
